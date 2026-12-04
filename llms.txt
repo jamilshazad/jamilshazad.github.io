@@ -1,0 +1,18 @@
+# JK Apps
+
+> JK Apps is an independent developer of mobile games. Its first game, RopeShot, is a precision shooting puzzle game for iPhone: one bullet, targets swinging on ropes, and a hostage you must not hit.
+
+## RopeShot
+
+- Genre: shooting puzzle / physics puzzle, for iPhone.
+- 60 handcrafted levels across 6 worlds: Warehouse, windy Rooftops, a rocking Pirate Ship, a Haunted House, a Candy Factory with bouncy jelly walls, and low-gravity Space.
+- Mechanics: time the swing, lead the shot, chain knock-offs, ricochets, wind, blackout levels, boss targets, slow-motion replays of winning shots.
+- Four weapons (revolver, shotgun, rifle and more), super shots and puzzle levels (dominoes, one shot, rope cut, chandelier).
+- Modes: daily challenge with streaks, Endless, 60-second Rush.
+- Plays fully offline. Languages: English, Spanish, Hindi, Urdu, Arabic.
+- Free to play with optional in-app purchases (Remove Ads, Starter Pack).
+
+## Pages
+
+- [RopeShot support and contact](https://jamilshazad.github.io/ropeshot-support/): help and contact email
+- [RopeShot privacy policy](https://jamilshazad.github.io/ropeshot-support/privacy.html): what data the game and its ads collect
